@@ -1,4 +1,4 @@
-# Gestão de Ativos - Sala de Aula 💻
+# Controle de Ativos - Sala de Aula 💻
 
 **Status do Projeto:** Em desenvolvimento / Fase de Planejamento e Documentação.
 
