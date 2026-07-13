@@ -15,7 +15,7 @@ O sistema está sendo projetado com foco nos requisitos da secretaria e coordena
 
 ---
 
-## 📋 Levantamento de Requisitos (Secretaria)
+## Levantamento de Requisitos (Secretaria)
 
 Baseado nas necessidades da escola, o sistema precisa atender aos seguintes pontos:
 1. **Rastreabilidade:** Saber exatamente em qual bancada ou sala cada notebook/computador está.
@@ -46,7 +46,7 @@ Como o projeto está na fase inicial de arquitetura, as tecnologias estudadas pa
 
 * `index.html` -> Tela de login inicial do sistema.
 * `/css/styles.css` -> Estilização da interface.
-* `/documentacao/arquitetura.md` -> Arquivo de texto explicando a estrutura das abas da planilha que servem de base para o sistema.
+* `/documentacao/banco_de_dados.md` -> Arquivo de texto explicando a estrutura das abas da planilha que servem de base para o sistema.
 
 ---
 
